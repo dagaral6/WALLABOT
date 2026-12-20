@@ -1,56 +1,29 @@
-# Config de 'dario' actualizada automaticamente (alertas agregadas).
-# 2026-10-04 10:39:03 | Nuevas: Inis Nemed
+# Config de 'dario' aplicada automaticamente desde el buzon.
+# Remitente: dariogarciaalvarez01@gmail.com | Nombre en el formulario: Darío
+# Aplicada: 2026-12-21 00:45:22
 
 email:
   smtp_host: smtp.gmail.com
   smtp_port: 587
-  sender: wallabot01@gmail.com
-  recipient: dariogarciaalvarez01@gmail.com
+  sender: "wallabot01@gmail.com"
+  recipient: "dariogarciaalvarez01@gmail.com"
+
 location:
   latitude: 39.4699
   longitude: -0.3763
   radius_km: 25
+
 delivery:
   in_person: true
-  shipping: true
+  shipping: false
+
 use_ai: true
+notify_mode: individual
+
 alerts:
-- name: Mare Nostrum
-  keywords: mare nostrum
-  max_price: 45
-  want:
-  - base
-  - lote
-- name: Camel Up
-  keywords: camel up
-  max_price: 35
-  want:
-  - base
-  - lote
-- name: Blood Rage
-  keywords: blood rage
-  max_price: 65
-  want:
-  - base
-  - lote
-- name: Friedrich
-  keywords: Friedrich
-  max_price: 40
-  want:
-  - base
-  - lote
-- name: El Grande
-  keywords: el, grande, el grande, juego de mesa
-  max_price: 20
-  want:
-  - base
-  - lote
-  exclude:
-  - peluche
-  - muñeco
-- name: Inis Nemed
-  keywords: inis nemed
-  want:
-  - lote
-  - expansion
+  - name: "Camel Up"
+    keywords: "camel up"
+    max_price: 30
+    want: ["base", "lote"]
+
 lote_bypass_price: true
